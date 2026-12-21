@@ -1,0 +1,2 @@
+This is my 1st time using a fgetc() function.
+and i learned it perfectly.

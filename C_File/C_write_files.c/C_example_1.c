@@ -10,7 +10,7 @@ int main()
 
     int length = strlen(str);
 
-    file = fopen("test.txt" , "w");
+    file = fopen("test_ 1.txt" , "w");
 
     if(file == NULL)
     {
